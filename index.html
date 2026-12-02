@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raíz — Café de Especialidad</title>
+<meta name="description" content="Raíz, café de especialidad en Buenos Aires. Del origen a tu taza.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;700;800&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="rz" style="width: 100%; background: #F4EFE6; overflow-x: clip">
+
+<!-- ============ NAV ============ -->
+<header class="topbar" style="position: sticky; top: 0; z-index: 50; color: #F4EFE6; background: rgba(26,23,20,.82); border-bottom: 1px solid rgba(244,239,230,.1)">
+<div class="wrap" style="display: flex; align-items: center; justify-content: space-between; gap: 24px; padding-top: 18px; padding-bottom: 18px; flex-wrap: wrap">
+<a href="#inicio" style="display: flex; align-items: center; gap: 14px; text-decoration: none; color: #F4EFE6">
+<svg width="34" height="34" viewBox="0 0 40 40" fill="none" aria-hidden="true"><circle cx="20" cy="20" r="19" stroke="#F4EFE6" stroke-width="1"></circle><path d="M20 8v14M20 22c-3 3-7 4-10 4M20 22c3 3 7 4 10 4M20 22v10M20 27c-2 2-4 3-6 3M20 27c2 2 4 3 6 3" stroke="#F4EFE6" stroke-width="1.3" stroke-linecap="round"></path></svg>
+<span class="serif" style="font-size: 24px; letter-spacing: .14em; font-weight: 500">RAÍZ</span>
+</a>
+<nav class="navlinks" aria-label="Principal" style="display: flex; gap: clamp(18px,2.6vw,40px); flex-wrap: wrap">
+<a class="navlink" href="#nosotros" style="color: #F4EFE6">Nosotros</a>
+<a class="navlink" href="#cafe" style="color: #F4EFE6">Menú</a>
+<a class="navlink" href="#origen" style="color: #F4EFE6">Ficha de origen</a>
+<a class="navlink" href="#catas" style="color: #F4EFE6">Catas</a>
+<a class="navlink" href="#tienda" style="color: #F4EFE6">Tienda</a>
+<a class="navlink" href="#contacto" style="color: #F4EFE6">Contacto</a>
+</nav>
+<div style="display: flex; align-items: center; gap: 12px">
+<a class="btn btn-ghost" href="#catas" style="min-height: 44px; padding: 0 22px">Reservar cata</a>
+<button type="button" id="btn-carrito" class="cart-btn" aria-label="Abrir carrito">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8L5 8Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"></path><path d="M9 10V6a3 3 0 0 1 6 0v4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path></svg>
+<span id="contador" class="cart-count">0</span>
+</button>
+</div>
+</div>
+</header>
+
+<!-- ============ INICIO ============ -->
+<section id="inicio" style="position: relative; min-height: calc(100vh - 80px); margin-top: -1px; background: #1A1714; color: #F4EFE6; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-end">
+<svg class="grain grain-light" aria-hidden="true" width="100%" height="100%"><filter id="gn1"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="3" stitchTiles="stitch"></feTurbulence></filter><rect width="100%" height="100%" filter="url(#gn1)"></rect></svg>
+<div class="hero-photo" aria-hidden="true"></div><div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(26,23,20,.9) 0%, rgba(26,23,20,.6) 38%, rgba(26,23,20,.08) 72%, rgba(26,23,20,0) 100%)"></div><div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(0deg, rgba(26,23,20,.9) 0%, transparent 35%)"></div><div class="kanji-bg serif" aria-hidden="true">根</div>
+<div class="blob" aria-hidden="true" style="width: 620px; height: 620px; left: 45%; top: 5%; background: rgba(201,119,74,.22)"></div><div class="blob s2" aria-hidden="true" style="width: 520px; height: 520px; left: -8%; top: 40%; background: rgba(110,74,53,.3)"></div><div class="blob s3" aria-hidden="true" style="width: 420px; height: 420px; left: 70%; top: 55%; background: rgba(78,91,65,.35)"></div><div aria-hidden="true" style="position: absolute; inset: 0; overflow: hidden"><span class="bean bn1"><svg width="22" height="31" viewBox="0 0 20 28" aria-hidden="true"><ellipse cx="10" cy="14" rx="9" ry="13" fill="#6B4A35"></ellipse><path d="M10 2 C6 9 14 18 10 26" stroke="#1A1714" stroke-width="1.4" fill="none"></path></svg></span><span class="bean bn2"><svg width="14" height="20" viewBox="0 0 20 28" aria-hidden="true"><ellipse cx="10" cy="14" rx="9" ry="13" fill="#8E5A3A"></ellipse><path d="M10 2 C6 9 14 18 10 26" stroke="#1A1714" stroke-width="1.4" fill="none"></path></svg></span><span class="bean bn3"><svg width="28" height="39" viewBox="0 0 20 28" aria-hidden="true"><ellipse cx="10" cy="14" rx="9" ry="13" fill="#5A3826"></ellipse><path d="M10 2 C6 9 14 18 10 26" stroke="#1A1714" stroke-width="1.4" fill="none"></path></svg></span><span class="bean bn4"><svg width="18" height="25" viewBox="0 0 20 28" aria-hidden="true"><ellipse cx="10" cy="14" rx="9" ry="13" fill="#7A5236"></ellipse><path d="M10 2 C6 9 14 18 10 26" stroke="#1A1714" stroke-width="1.4" fill="none"></path></svg></span><span class="bean bn5"><svg width="24" height="34" viewBox="0 0 20 28" aria-hidden="true"><ellipse cx="10" cy="14" rx="9" ry="13" fill="#6B4A35"></ellipse><path d="M10 2 C6 9 14 18 10 26" stroke="#1A1714" stroke-width="1.4" fill="none"></path></svg></span><span class="bean bn6"><svg width="12" height="17" viewBox="0 0 20 28" aria-hidden="true"><ellipse cx="10" cy="14" rx="9" ry="13" fill="#8E5A3A"></ellipse><path d="M10 2 C6 9 14 18 10 26" stroke="#1A1714" stroke-width="1.4" fill="none"></path></svg></span><span class="bean bn7"><svg width="20" height="28" viewBox="0 0 20 28" aria-hidden="true"><ellipse cx="10" cy="14" rx="9" ry="13" fill="#5A3826"></ellipse><path d="M10 2 C6 9 14 18 10 26" stroke="#1A1714" stroke-width="1.4" fill="none"></path></svg></span><span class="bean bn8"><svg width="16" height="22" viewBox="0 0 20 28" aria-hidden="true"><ellipse cx="10" cy="14" rx="9" ry="13" fill="#7A5236"></ellipse><path d="M10 2 C6 9 14 18 10 26" stroke="#1A1714" stroke-width="1.4" fill="none"></path></svg></span></div>
+
+<div class="wrap hero-grid" style="position: relative; width: 100%; display: grid; grid-template-columns: minmax(0,1.15fr) minmax(0,.85fr); gap: 48px; align-items: center; padding-top: 70px; padding-bottom: 40px">
+<div style="display: flex; flex-direction: column; gap: 34px">
+<div class="eyebrow rise d1" style="color: #C9774A; display: flex; align-items: center; gap: 14px"><span style="width: 40px; height: 1px; background: #C9774A"></span>Café de especialidad · Buenos Aires</div>
+<h1 class="h-title serif rise d2">Del origen<br>a tu <em>taza.</em></h1>
+<p class="rise d3" style="margin: 0; max-width: 470px; font-size: 18px; line-height: 1.7; color: rgba(244,239,230,.72); font-weight: 300">Cada grano tiene una historia: una finca, una altura, una cosecha y alguien que lo cuidó. En Raíz te la contamos taza por taza.</p>
+<div class="rise d4" style="display: flex; gap: 14px; flex-wrap: wrap">
+<a class="btn btn-solid" href="#cafe">Conocé nuestros cafés
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
+<a class="btn btn-ghost" href="#origen">Ver ficha de origen</a>
+</div>
+</div>
+
+<!-- columna derecha: deja ver la imagen de fondo -->
+<div class="rise d3 hero-side" style="position: relative">
+<div aria-hidden="true" style="position: absolute; left: 4%; top: 8%; width: 132px; height: 132px; border-radius: 50%; background: #F4EFE6; box-shadow: 0 20px 40px -16px rgba(0,0,0,.6); display: flex; align-items: center; justify-content: center">
+<svg class="seal-ring" viewBox="0 0 132 132" width="132" height="132" style="position: absolute; inset: 0"><defs><path id="sealPath" d="M66 66 m-50 0 a50 50 0 1 1 100 0 a50 50 0 1 1 -100 0"></path></defs><text font-family="Manrope, sans-serif" font-size="9.5" font-weight="600" letter-spacing="3.2" fill="#1E1B18"><textPath href="#sealPath">CAFÉ DE ESPECIALIDAD · BUENOS AIRES ·</textPath></text></svg>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 2px">
+<svg width="34" height="34" viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="19" stroke="#8E4A26" stroke-width="1.2"></circle><path d="M20 8v14M20 22c-3 3-7 4-10 4M20 22c3 3 7 4 10 4M20 22v10M20 27c-2 2-4 3-6 3M20 27c2 2 4 3 6 3" stroke="#8E4A26" stroke-width="1.4" stroke-linecap="round"></path></svg>
+<span class="serif" style="font-size: 13px; letter-spacing: .2em; color: #1E1B18">RAÍZ</span>
+</div>
+</div>
+<div class="float-y" style="position: absolute; left: 0; bottom: 6%; display: flex; align-items: center; gap: 14px; background: #F4EFE6; color: #1E1B18; padding: 10px 22px 10px 10px; border-radius: 999px; box-shadow: 0 20px 40px -18px rgba(0,0,0,.6)">
+<img src="img/pasteleria.jpg" alt="Pastelería artesanal" style="width: 64px; height: 64px; border-radius: 50%; object-fit: cover">
+<span style="display: flex; flex-direction: column"><span class="serif" style="font-size: 17px">Pastelería de autor</span><span style="font-size: 12px; color: #5A5249">Horneada cada mañana</span></span>
+</div>
+</div>
+</div>
+
+<div class="wrap" style="position: relative; width: 100%; display: flex; justify-content: space-between; align-items: center; padding-bottom: 28px; font-size: 12px; letter-spacing: .22em; text-transform: uppercase; color: rgba(244,239,230,.5)">
+<span>Est. Buenos Aires</span>
+<span class="scroll-cue" style="display: flex; align-items: center; gap: 10px">Deslizá
+<svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path></svg></span>
+<span>Tostado en lotes pequeños</span>
+</div>
+</section>
+
+<!-- marquee -->
+<div aria-hidden="true" style="background: #C9774A; color: #1E1B18; overflow: hidden; padding: 20px 0; border-top: 1px solid rgba(30,27,24,.2)">
+<div class="marq serif" style="font-size: 28px; gap: 0">
+<span style="padding-right: 48px; white-space: nowrap">Café de especialidad <span style="opacity: .5">✦</span> Trazabilidad <span style="opacity: .5">✦</span> Tostado propio <span style="opacity: .5">✦</span> Métodos de filtrado <span style="opacity: .5">✦</span> Catas guiadas <span style="opacity: .5">✦</span> Del origen a tu taza <span style="opacity: .5">✦</span></span>
+<span style="padding-right: 48px; white-space: nowrap">Café de especialidad <span style="opacity: .5">✦</span> Trazabilidad <span style="opacity: .5">✦</span> Tostado propio <span style="opacity: .5">✦</span> Métodos de filtrado <span style="opacity: .5">✦</span> Catas guiadas <span style="opacity: .5">✦</span> Del origen a tu taza <span style="opacity: .5">✦</span></span>
+</div>
+</div>
+
+<!-- ============ NOSOTROS ============ -->
+<section id="nosotros" style="position: relative; padding: clamp(90px,12vw,160px) 0">
+<svg class="grain" aria-hidden="true" width="100%" height="100%"><filter id="gn2"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" stitchTiles="stitch"></feTurbulence></filter><rect width="100%" height="100%" filter="url(#gn2)"></rect></svg>
+<div class="wrap nos-grid" style="position: relative">
+<div class="reveal" style="position: relative; max-width: 460px; width: 100%; justify-self: center">
+<div class="img-frame" style="aspect-ratio: 4 / 5; background: #D9CBB5">
+<img class="photo kenburns" src="img/nosotros-raiz.jpg" alt="Planta de café con sus raíces a la vista dentro de un frasco de vidrio, junto a una taza de cerámica">
+<button type="button" class="hot h1p" aria-label="Cosecha"><span class="tip"><b>Cosecha</b>Cerezas maduras elegidas a mano, una por una.</span></button>
+<button type="button" class="hot h2p" aria-label="Origen"><span class="tip"><b>Origen</b>Conocemos la finca, la altura y a quien cultivó cada lote.</span></button>
+<button type="button" class="hot h3p" aria-label="Tu taza"><span class="tip"><b>Tu taza</b>El final del recorrido: un café con historia.</span></button>
+</div>
+<div style="position: absolute; right: -28px; top: -32px; width: 34%; aspect-ratio: 1; box-shadow: 0 24px 50px -20px rgba(30,27,24,.55); background: #1E1B18; color: #F4EFE6; border-radius: 4px; padding: 26px; display: flex; flex-direction: column; justify-content: space-between">
+<span class="serif" style="font-size: 52px; line-height: 1; color: #C9774A">根</span>
+<span style="font-size: 12px; line-height: 1.5; color: rgba(244,239,230,.78)">“Raíz” en japonés. Donde todo empieza.</span>
+</div>
+<p style="margin: 18px 0 0; font-size: 13px; line-height: 1.6; color: #5A5249; display: flex; gap: 10px; align-items: center"><span style="width: 28px; height: 1px; background: #8E4A26"></span>Tocá los puntos: de la raíz a tu taza.</p>
+</div>
+
+<div class="reveal" style="display: flex; flex-direction: column; gap: 30px">
+<div class="eyebrow" style="color: #8E4A26">01 — Nosotros</div>
+<h2 class="serif" style="margin: 0; font-size: clamp(40px,5vw,72px); line-height: 1.02; font-weight: 500; letter-spacing: -.015em">Un café pequeño con una idea grande: <em style="color: #8E4A26">volver al origen.</em></h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.8; color: #4A433C">Así como una planta depende de sus raíces, cada taza depende de su origen. Por eso nos llamamos Raíz: nacimos del amor por el café y por las historias que hay detrás de cada grano. Inspirados en la calma del diseño japonés y la calidez escandinava, creamos un espacio simple, honesto y cuidado, donde el protagonista es el grano.</p>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; padding-top: 26px; border-top: 1px solid rgba(30,27,24,.15)"><div style="display: flex; flex-direction: column; gap: 12px"><div class="circle-img"><img class="photo" src="img/nosotros-trazabilidad.jpg" alt="Manos sosteniendo granos tostados"></div><span class="serif" style="font-size: 15px; color: #8E4A26">01</span><span style="font-weight: 600; font-size: 15px">Trazabilidad</span><span style="font-size: 14px; line-height: 1.6; color: #5A5249">Cada producto indica el productor, la finca y hace cuántas generaciones esa familia cultiva el grano.</span></div><div style="display: flex; flex-direction: column; gap: 12px"><div class="circle-img"><img class="photo" src="img/nosotros-japandi.jpg" alt="Barra de café de estilo japandi"></div><span class="serif" style="font-size: 15px; color: #8E4A26">02</span><span style="font-weight: 600; font-size: 15px">Estética Japandi</span><span style="font-size: 14px; line-height: 1.6; color: #5A5249">Madera clara, plantas y luz natural. Espacios simples, sin objetos de más.</span></div><div style="display: flex; flex-direction: column; gap: 12px"><div class="circle-img"><img class="photo" src="img/nosotros-comunidad.jpg" alt="Roll de canela con nueces"></div><span class="serif" style="font-size: 15px; color: #8E4A26">03</span><span style="font-weight: 600; font-size: 15px">Comunidad</span><span style="font-size: 14px; line-height: 1.6; color: #5A5249">Mesas comunales para compartir y encuentros mensuales de historia y café.</span></div></div>
+</div>
+</div>
+</section>
+
+<!-- ============ CAFÉ ============ -->
+<section id="cafe" class="flow-bg" style="position: relative; padding: clamp(80px,10vw,140px) 0">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 56px">
+<div class="reveal" style="display: flex; justify-content: space-between; align-items: flex-end; gap: 32px; flex-wrap: wrap">
+<div style="display: flex; flex-direction: column; gap: 22px; max-width: 640px">
+<div class="eyebrow" style="color: #8E4A26">02 — Menú</div>
+<h2 class="serif" style="margin: 0; font-size: clamp(40px,5vw,72px); line-height: 1.02; font-weight: 500; letter-spacing: -.015em">Nuestra carta de orígenes</h2>
+<p style="margin: 0; font-size: 16px; line-height: 1.7; color: #4A433C">Pasá el mouse por cada café: la foto toma color y aparecen sus notas de cata.</p>
+</div>
+<div id="filtros" role="group" aria-label="Filtrar por preparación" style="display: flex; gap: 10px; flex-wrap: wrap">
+
+</div>
+</div>
+
+<div class="reveal" style="position: relative; min-height: 380px; border-radius: 8px 220px 8px 8px; overflow: hidden; box-shadow: 0 40px 80px -40px rgba(30,27,24,.6); display: flex; align-items: center">
+<video id="video-raiz" class="band-video" autoplay muted loop playsinline preload="metadata" poster="img/video-poster.jpg" aria-label="Video de Raíz: la planta de café, el ritual, la preparación en V60 y la cata">
+<source src="video/raiz-origen.mp4" type="video/mp4">
+Tu navegador no puede reproducir este video.
+</video>
+<div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(26,23,20,.85) 0%, rgba(26,23,20,.45) 45%, rgba(26,23,20,0) 80%)"></div>
+<div style="position: relative; display: flex; flex-direction: column; gap: 16px; color: #F4EFE6; max-width: 460px; padding: 48px clamp(28px,6%,90px)">
+<span class="eyebrow" style="color: #E3A57E">Video · Del origen a tu taza</span>
+<span class="serif" style="font-size: clamp(26px,3vw,42px); line-height: 1.1">De la planta a la cata, cada paso cuenta.</span>
+<div class="chapters chapters-video" style="width: 100%; max-width: 300px; font-size: 12px; letter-spacing: .22em; text-transform: uppercase; color: rgba(244,239,230,.75)"><span>01 — La planta</span><span>02 — El ritual</span><span>03 — La preparación</span><span>04 — La cata</span></div>
+<div class="bar-prog" style="width: 100%; max-width: 300px"></div>
+<button type="button" id="btn-video" class="btn btn-ghost" style="align-self: flex-start; min-height: 44px; padding: 0 20px" aria-label="Pausar video">
+<svg id="ico-pausa" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14"></rect><rect x="14" y="5" width="4" height="14"></rect></svg>
+<svg id="ico-play" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="display: none"><path d="M7 5v14l12-7z"></path></svg>
+<span id="txt-video">Pausar</span>
+</button>
+</div>
+</div>
+<div id="grilla-cafes" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 22px">
+
+</div>
+<div class="reveal" id="pasteleria" style="display: flex; flex-direction: column; gap: 22px; margin-top: 30px">
+<div style="display: flex; flex-direction: column; gap: 10px"><div class="eyebrow" style="color: #8E4A26">Para comer</div><h3 class="serif" style="margin: 0; font-size: clamp(30px,3.4vw,46px); font-weight: 500">Pastelería de <em style="color: #8E4A26">elaboración propia.</em></h3></div>
+<div class="pastel-grid">
+<article class="pastel"><img src="img/nosotros-comunidad.jpg" alt="Rollo de canela con nueces pecan"><div><h4 class="serif">Rollo de canela y nuez pecan</h4><p>Horneado en el local todas las mañanas, con glaseado suave.</p></div></article>
+<article class="pastel"><img src="img/pasteleria.jpg" alt="Selección de pastelería del día"><div><h4 class="serif">Selección de pastelería del día</h4><p>Medialunas, scones y facturas de manteca, variables según el día.</p></div></article>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ============ FICHA DE ORIGEN ============ -->
+<section id="origen" style="position: relative; padding: clamp(80px,10vw,140px) 0; background: #1A1714; color: #F4EFE6; overflow: hidden">
+<svg class="grain grain-light" aria-hidden="true" width="100%" height="100%"><filter id="gn3"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="3" stitchTiles="stitch"></feTurbulence></filter><rect width="100%" height="100%" filter="url(#gn3)"></rect></svg>
+<div class="blob s2" aria-hidden="true" style="width: 560px; height: 560px; left: 60%; top: -10%; background: rgba(201,119,74,.22)"></div><div class="blob s3" aria-hidden="true" style="width: 480px; height: 480px; left: -10%; top: 50%; background: rgba(78,91,65,.3)"></div><div class="orbit" aria-hidden="true" style="width: 900px; height: 900px; right: -300px; top: -260px"></div><div class="orbit" aria-hidden="true" style="width: 1300px; height: 1300px; right: -500px; top: -460px; animation-duration: 120s; animation-direction: reverse"></div><div class="wrap" style="position: relative; display: flex; flex-direction: column; gap: 56px">
+<div class="reveal" style="display: flex; justify-content: space-between; align-items: flex-end; gap: 32px; flex-wrap: wrap">
+<div style="display: flex; flex-direction: column; gap: 22px; max-width: 680px">
+<div class="eyebrow" style="color: #C9774A">03 — Ficha de origen</div>
+<h2 class="serif" style="margin: 0; font-size: clamp(40px,5vw,72px); line-height: 1.02; font-weight: 500; letter-spacing: -.015em">Cada taza tiene <em style="color: #C9774A">coordenadas.</em></h2>
+</div>
+<p style="margin: 0; max-width: 360px; font-size: 15px; line-height: 1.7; color: rgba(244,239,230,.65)">Elegí un origen y seguí el recorrido del grano desde la finca hasta nuestra barra en Buenos Aires.</p>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 48px; align-items: start">
+<!-- tabs -->
+<div id="tabs-origen" role="tablist" aria-label="Orígenes" style="display: flex; flex-direction: column">
+
+</div>
+
+<!-- map + data -->
+<div class="ficha-main" style="display: flex; flex-direction: column; gap: 28px; min-width: 0">
+<div style="position: relative; aspect-ratio: 2 / 1; border: 1px solid rgba(244,239,230,.12); border-radius: 6px; overflow: hidden; background: #211C18">
+<svg viewBox="0 0 360 180" preserveAspectRatio="none" width="100%" height="100%" aria-hidden="true" style="position: absolute; inset: 0">
+<rect x="0" y="66.5" width="360" height="47" fill="rgba(201,119,74,.08)"></rect>
+<line x1="0" y1="66.5" x2="360" y2="66.5" stroke="rgba(201,119,74,.35)" stroke-width=".4" stroke-dasharray="2 2"></line>
+<line x1="0" y1="113.5" x2="360" y2="113.5" stroke="rgba(201,119,74,.35)" stroke-width=".4" stroke-dasharray="2 2"></line>
+<line x1="0" y1="90" x2="360" y2="90" stroke="rgba(244,239,230,.12)" stroke-width=".4"></line>
+<g stroke="rgba(244,239,230,.05)" stroke-width=".3"><line x1="60" y1="0" x2="60" y2="180"></line><line x1="120" y1="0" x2="120" y2="180"></line><line x1="180" y1="0" x2="180" y2="180"></line><line x1="240" y1="0" x2="240" y2="180"></line><line x1="300" y1="0" x2="300" y2="180"></line><line x1="0" y1="30" x2="360" y2="30"></line><line x1="0" y1="60" x2="360" y2="60"></line><line x1="0" y1="120" x2="360" y2="120"></line><line x1="0" y1="150" x2="360" y2="150"></line></g>
+<g id="rutas"></g>
+</svg>
+<span style="position: absolute; left: 16px; top: 14px; font-size: 11px; letter-spacing: .22em; text-transform: uppercase; color: rgba(201,119,74,.85)">Cinturón del café</span>
+<div id="pines" style="position: absolute; inset: 0"></div>
+<span class="pin home p-ba"></span>
+<span style="position: absolute; left: 35.2%; top: 71%; font-size: 12px; color: #F4EFE6; letter-spacing: .08em">Raíz · Buenos Aires</span>
+<span style="position: absolute; right: 16px; bottom: 14px; font-size: 11px; color: rgba(244,239,230,.5)"><span data-origen="coords"></span></span>
+</div>
+
+<div class="fade-key" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1px; background: rgba(244,239,230,.12); border: 1px solid rgba(244,239,230,.12); border-radius: 6px; overflow: hidden">
+<div style="background: #1A1714; padding: 22px; display: flex; flex-direction: column; gap: 8px"><span style="font-size: 11px; letter-spacing: .22em; text-transform: uppercase; color: rgba(244,239,230,.55)">Altura</span><span class="serif" style="font-size: 22px"><span data-origen="altitude"></span></span></div>
+<div style="background: #1A1714; padding: 22px; display: flex; flex-direction: column; gap: 8px"><span style="font-size: 11px; letter-spacing: .22em; text-transform: uppercase; color: rgba(244,239,230,.55)">Productor</span><span class="serif" style="font-size: 22px"><span data-origen="variety"></span></span></div>
+<div style="background: #1A1714; padding: 22px; display: flex; flex-direction: column; gap: 8px"><span style="font-size: 11px; letter-spacing: .22em; text-transform: uppercase; color: rgba(244,239,230,.55)">Proceso</span><span class="serif" style="font-size: 22px"><span data-origen="process"></span></span></div>
+<div style="background: #1A1714; padding: 22px; display: flex; flex-direction: column; gap: 8px"><span style="font-size: 11px; letter-spacing: .22em; text-transform: uppercase; color: rgba(244,239,230,.55)">Finca</span><span class="serif" style="font-size: 22px"><span data-origen="harvest"></span></span></div>
+</div>
+<p class="serif" style="margin: 0; font-size: clamp(20px,2vw,26px); line-height: 1.5; color: rgba(244,239,230,.85)"><span data-origen="story"></span> <span style="color: #C9774A; font-style: italic">Notas: <span data-origen="notes"></span>.</span></p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ============ CATAS ============ -->
+<section id="catas" style="position: relative; padding: clamp(80px,10vw,140px) 0">
+<svg class="grain" aria-hidden="true" width="100%" height="100%"><filter id="gn4"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" stitchTiles="stitch"></feTurbulence></filter><rect width="100%" height="100%" filter="url(#gn4)"></rect></svg>
+<div class="wrap" style="position: relative; display: flex; flex-direction: column; gap: 48px">
+<div class="reveal" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 32px; align-items: center">
+<div style="display: flex; flex-direction: column; gap: 22px">
+<div class="eyebrow" style="color: #8E4A26">04 — Catas</div>
+<h2 class="serif" style="margin: 0; font-size: clamp(40px,5vw,72px); line-height: 1.02; font-weight: 500; letter-spacing: -.015em">Aprendé a <em style="color: #8E4A26">saborear</em> el origen.</h2>
+</div>
+<div style="display: flex; flex-direction: column; gap: 22px"><div class="arch-img"><img class="photo kenburns" src="img/catas.jpg" alt="Mesa de cata con cuencos de café, granos verdes y tostados, cucharas y una rueda de sabores">
+<button type="button" class="hot c1p" aria-label="Oler y romper la costra"><span class="tip tip-down"><b>1. Aroma</b>Rompemos la costra con la cuchara y olemos el café recién molido.</span></button>
+<button type="button" class="hot c2p" aria-label="Comparar granos"><span class="tip"><b>2. Grano</b>Comparamos el grano verde con el tostado para entender el proceso.</span></button>
+<button type="button" class="hot c3p" aria-label="Rueda de sabores"><span class="tip"><b>3. Sabor</b>Con la rueda de sabores ponemos nombre a lo que sentimos.</span></button>
+</div>
+<p style="margin: 0; font-size: 13px; color: #5A5249; display: flex; gap: 10px; align-items: center"><span style="width: 28px; height: 1px; background: #8E4A26"></span>Tocá los puntos: así es una cata en Raíz.</p><p style="margin: 0; font-size: 16px; line-height: 1.75; color: #4A433C">Encuentros guiados en grupos reducidos para conocer métodos, comparar orígenes y entrenar el paladar. Reservá tu lugar en un clic.</p></div>
+</div>
+<div id="lista-catas" class="reveal" style="display: flex; flex-direction: column; border-bottom: 1px solid rgba(30,27,24,.15)">
+
+</div>
+</div>
+</section>
+
+<!-- ============ CONTACTO ============ -->
+<!-- ============ TIENDA ============ -->
+<section id="tienda" class="flow-bg" style="position: relative; padding: clamp(80px,10vw,140px) 0">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 48px">
+<div class="reveal" style="display: flex; justify-content: space-between; align-items: flex-end; gap: 32px; flex-wrap: wrap">
+<div style="display: flex; flex-direction: column; gap: 22px; max-width: 640px">
+<div class="eyebrow" style="color: #8E4A26">05 — Tienda online</div>
+<h2 class="serif" style="margin: 0; font-size: clamp(40px,5vw,72px); line-height: 1.02; font-weight: 500; letter-spacing: -.015em">Llevá Raíz <em style="color: #8E4A26">a tu casa.</em></h2>
+<p style="margin: 0; font-size: 16px; line-height: 1.7; color: #4A433C">Los mismos cafés que servimos en el local, con su origen y su productor. Tostados cada semana en Buenos Aires.</p>
+</div>
+<div id="filtros-tienda" role="group" aria-label="Filtrar productos" style="display: flex; gap: 10px; flex-wrap: wrap"></div>
+</div>
+<div id="grilla-tienda" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 22px"></div>
+</div>
+</section>
+
+<!-- ============ CONTACTO ============ -->
+<section id="contacto" style="position: relative; background: #1A1714; color: #F4EFE6; padding: clamp(80px,10vw,140px) 0 0; overflow: hidden">
+<svg class="grain grain-light" aria-hidden="true" width="100%" height="100%"><filter id="gn5"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="3" stitchTiles="stitch"></feTurbulence></filter><rect width="100%" height="100%" filter="url(#gn5)"></rect></svg>
+<div class="blob" aria-hidden="true" style="width: 600px; height: 600px; left: 50%; top: 10%; background: rgba(201,119,74,.25)"></div><div class="blob s3" aria-hidden="true" style="width: 460px; height: 460px; left: 0%; top: 45%; background: rgba(110,74,53,.4)"></div><div class="wrap" style="position: relative; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: clamp(48px,7vw,110px)">
+<div class="reveal" style="display: flex; flex-direction: column; gap: 32px">
+<div class="eyebrow" style="color: #C9774A">06 — Contacto</div>
+<h2 class="serif" style="margin: 0; font-size: clamp(40px,5vw,72px); line-height: 1.02; font-weight: 500; letter-spacing: -.015em">Vení a tomar<br>un café <em style="color: #C9774A">con nosotros.</em></h2>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; padding-top: 12px">
+<div style="display: flex; flex-direction: column; gap: 8px"><span style="font-size: 11px; letter-spacing: .22em; text-transform: uppercase; color: rgba(244,239,230,.55)">Dirección</span><span style="font-size: 16px; line-height: 1.6">Costa Rica 4900<br>Palermo, CABA</span></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><span style="font-size: 11px; letter-spacing: .22em; text-transform: uppercase; color: rgba(244,239,230,.55)">Horarios</span><span style="font-size: 16px; line-height: 1.6">Lun a Vie 8 a 20 h<br>Sáb-Dom 9 a 20 h</span></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><span style="font-size: 11px; letter-spacing: .22em; text-transform: uppercase; color: rgba(244,239,230,.55)">Escribinos</span><a href="mailto:hola@raizcafe.com" style="font-size: 16px; color: #F4EFE6">hola@raizcafe.com</a></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><span style="font-size: 11px; letter-spacing: .22em; text-transform: uppercase; color: rgba(244,239,230,.55)">Seguinos</span><a href="https://instagram.com" style="font-size: 16px; color: #F4EFE6">@raiz.cafe</a></div>
+</div>
+<iframe class="mapa-google" src="https://maps.google.com/maps?q=Costa+Rica+4900,+Palermo,+Buenos+Aires&amp;z=16&amp;output=embed" title="Ubicación de Raíz en el mapa" loading="lazy"></iframe>
+</div>
+
+<div class="reveal" style="background: rgba(244,239,230,.04); border: 1px solid rgba(244,239,230,.12); border-radius: 8px; padding: clamp(28px,4vw,48px)">
+<form id="form-contacto" style="display: flex; flex-direction: column; gap: 26px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 26px">
+<div class="field"><label for="f-nombre">Nombre</label><input id="f-nombre" type="text" placeholder="Tu nombre"></div>
+<div class="field"><label for="f-mail">Email</label><input id="f-mail" type="email" placeholder="tu@email.com"></div>
+</div>
+<div class="field"><label for="f-motivo">Motivo</label><select id="f-motivo"><option>Consulta general</option><option>Reserva de cata</option><option>Pedido de la tienda</option></select></div>
+<div class="field"><label for="f-msj">Mensaje</label><textarea id="f-msj" rows="4" placeholder="Contanos..."></textarea></div>
+<button type="submit" class="btn btn-solid" style="align-self: flex-start">Enviar mensaje
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+</form>
+<div id="gracias" hidden class="fade-key" style="display: flex; flex-direction: column; gap: 18px; align-items: flex-start; padding: 40px 0">
+<span class="serif" style="font-size: 72px; line-height: 1; color: #C9774A">根</span>
+<h3 class="serif" style="margin: 0; font-size: 34px; font-weight: 500">¡Gracias por escribirnos!</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.7; color: rgba(244,239,230,.7)">Te respondemos a la brevedad. Mientras tanto, el café está listo.</p>
+<button type="button" id="otro-mensaje" class="btn btn-ghost">Enviar otro mensaje</button>
+</div>
+</div>
+</div>
+
+<footer class="wrap" style="position: relative; padding-top: clamp(80px,10vw,140px)">
+<div style="display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; padding: 28px 0; border-top: 1px solid rgba(244,239,230,.12); font-size: 13px; color: rgba(244,239,230,.55)">
+<span>© 2026 Raíz — Café de Especialidad</span>
+<span>Costa Rica 4900, Palermo · Lun a Vie 8 a 20 h · Sáb-Dom 9 a 20 h</span>
+<a href="#inicio" style="color: rgba(244,239,230,.75); text-decoration: none; min-height: 44px; display: inline-flex; align-items: center">Volver arriba ↑</a>
+</div>
+<p class="foot-word serif" aria-hidden="true">RAÍZ 根</p>
+</footer>
+</section>
+
+</div>
+
+<!-- ============ CARRITO ============ -->
+<div id="carrito-fondo" class="cart-overlay" hidden></div>
+<aside id="carrito" class="cart-drawer" aria-label="Carrito de compras" aria-hidden="true">
+<div class="cart-head">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<span class="eyebrow" style="color: #8E4A26">Tu pedido</span>
+<h2 class="serif" style="margin: 0; font-size: 32px; font-weight: 500">Carrito</h2>
+</div>
+<button type="button" id="cerrar-carrito" class="cart-close" aria-label="Cerrar carrito">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path></svg>
+</button>
+</div>
+
+<div id="carrito-vacio" class="cart-empty">
+<span class="serif" style="font-size: 64px; color: #C9774A; line-height: 1">根</span>
+<p style="margin: 0; font-size: 16px">Tu carrito está vacío.</p>
+<a href="#tienda" id="ir-a-cafes" class="btn btn-dark">Ir a la tienda</a>
+</div>
+
+<ul id="carrito-items" class="cart-list"></ul>
+
+<div id="carrito-pie" class="cart-foot" hidden>
+<div class="cart-row"><span>Subtotal</span><span id="subtotal">$0</span></div>
+<div class="cart-row" style="font-size: 13px; color: #5A5249"><span>Envío</span><span id="envio">Gratis</span></div>
+<div class="cart-row" style="font-size: 13px; color: #5A5249"><span id="envio-nota">Envío gratis en compras desde $40.000</span><span></span></div>
+<div class="cart-row cart-total"><span>Total</span><span id="total">$0</span></div>
+<button type="button" id="finalizar" class="btn btn-dark" style="width: 100%; justify-content: center">Finalizar compra</button>
+</div>
+
+<div id="carrito-ok" class="cart-empty" hidden>
+<span class="serif" style="font-size: 64px; color: #C9774A; line-height: 1">根</span>
+<h3 class="serif" style="margin: 0; font-size: 28px; font-weight: 500">¡Gracias por tu compra!</h3>
+<p style="margin: 0; font-size: 15px; color: #5A5249; line-height: 1.6">Tostamos tu café y te avisamos cuando esté listo para retirar o enviar.</p>
+<button type="button" id="seguir-comprando" class="btn btn-dark">Seguir comprando</button>
+</div>
+</aside>
+
+<div id="aviso" class="toast" role="status" aria-live="polite"></div>
+<script src="js/script.js"></script>
+</body>
+</html>
